@@ -60,6 +60,12 @@ college-programming-sheets/
 │   │       ├── question2.cpp
 │   │       └── videos.md
 │   ├── Sheet 3/
+│   │   ├── README.md
+│   │   ├── question1.cpp
+│   │   ├── question2.cpp
+│   │   ├── question3.cpp
+│   │   ├── question4.cpp
+│   │   └── videos.md
 │   └── Sheet 4/
 │
 ├── 2025/
@@ -82,7 +88,7 @@ college-programming-sheets/
 
 Every sheet has its own dedicated folder containing:
 
-- **README.md:** Sheet overview, problem descriptions, step-by-step explanations, examples, and recommended video tutorials or playlists.
+- **README.md:** Sheet overview, problem descriptions, step-by-step explanations, and examples.
 - **C++ Solution Files:** A separate `.cpp` file for each question, containing its corresponding solution.
 - **Video Resources:** Curated links documented in the sheet's `videos.md`, matched to the concepts and problems covered.
 
@@ -103,7 +109,7 @@ Each question is stored in a separate `.cpp` file to keep solutions organized an
 
 ## 🎥 Learning Resources
 
-Relevant video tutorials and playlists are documented inside each sheet's README. Resources are selected according to the concepts required by the questions, helping students understand both the theory and practical implementation.
+Relevant video tutorials and playlists are documented inside each sheet's `videos.md`. Resources are selected according to the concepts required by the questions, helping students understand both the theory and practical implementation.
 
 ## ✅ Progress Tracking
 
