@@ -6,7 +6,7 @@ COMP 205 Object-Oriented Programming sheets for the 2025 cohort.
 
 | Sheet | Focus | Status |
 |-------|-------|--------|
-| Sheet 1 | Functions; series; prime numbers; `Point_3D` | Not uploaded yet |
+| [Sheet 1](./Sheet%201/) | Functions; series; prime numbers; `Point_3D` | Completed |
 | Sheet 2 | Classes; recursive GCD; series; complex numbers | Not uploaded yet |
 | Sheet 3 | Constructors; static members; sorting and searching | Not uploaded yet |
 | Sheet 4 | Friend functions and classes; prime processing | Not uploaded yet |
