@@ -256,10 +256,18 @@ Product of non-prime factorials in n1: 24
 Product of non-prime factorials in n2: 720
 
 Object with max sum of N:
-n2
+m = 3
+Index	N[i]	T[i]
+1	3	Yes
+2	6	No
+3	7	Yes
 
 Object with min product of N:
-n1
+m = 3
+Index	N[i]	T[i]
+1	2	Yes
+2	4	No
+3	5	Yes
 ```
 
 التفسير:
@@ -386,7 +394,10 @@ Distance first-last in p1: 5
 Distance first-last in p2: 1
 
 Object with max norm:
-p1
+m = 2
+Index	x	y	z	Norm
+1	0	0	0	0
+2	3	4	0	5
 
 Min distance between first and last: 1
 ```
