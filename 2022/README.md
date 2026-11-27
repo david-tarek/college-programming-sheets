@@ -6,7 +6,7 @@ COMP 205 Object-Oriented Programming sheets for the 2022 cohort.
 
 | Sheet | Focus | Status |
 |-------|-------|--------|
-| Sheet 1 | Functions; default arguments; arrays; overloading | Not uploaded yet |
+| [Sheet 1](./Sheet%201/) | Functions; default arguments; arrays; overloading; merge | Completed |
 | Sheet 2 | Structs; arrays of structs; series | Not uploaded yet |
 | Sheet 3 | Classes; ratios; prime numbers; matrix columns | Not uploaded yet |
 | Sheet 4 | Constructors; bank account, vector, date, student, time | Not uploaded yet |
