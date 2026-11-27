@@ -6,7 +6,7 @@ COMP 205 Object-Oriented Programming sheets for the 2024 cohort.
 
 | Sheet | Focus | Status |
 |-------|-------|--------|
-| Sheet 1 | Functions; default arguments; overloading; arrays | Not uploaded yet |
+| [Sheet 1](./Sheet%201/) | Functions; default arguments; overloading; arrays | Completed |
 | Sheet 2 | Structs and classes; arrays of objects | Not uploaded yet |
 | Sheet 3 | Classes; static members; recursive GCD; friends | Not uploaded yet |
 | Sheet 4 | Operator overloading; arrays and matrices | Not uploaded yet |
