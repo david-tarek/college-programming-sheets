@@ -10,6 +10,7 @@ COMP 205 Object-Oriented Programming sheets for the 2026 cohort.
 | [Sheet 2](./Sheet%202/) | Classes, Math & 3D Geometry | Completed |
 | [Sheet 3](./Sheet%203/) | Constructors, `const` & Static Members | Completed |
 | [Sheet 4](./Sheet%204/) | Friend Functions & Friend Classes | Completed |
+| [Sheet 5](./Sheet%205/) | Operator Overloading & Combinations | Completed |
 
 ## Sheet 2 Layout
 
