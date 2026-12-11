@@ -43,7 +43,7 @@
 ## Bubble Sort
 
 - **Arabic:** [Bubble sort مع مثال | شرح بالعربي](https://www.youtube.com/watch?v=hoJtA92G0KQ) — فوت آي تي
-- **English:** [Bubble Sort Algorithm Explained in C++](https://www.youtube.com/watch?v=oj5t0Nso6Oo)
+- **English:** [Bubble Sort | C++ Example](https://www.youtube.com/watch?v=62Ai0p1xUpE)
 
 ## Binary Search
 
