@@ -14,12 +14,12 @@
 ### Arrays of Objects
 
 - **Arabic:** [(3) Structure (Struct) in C++ — Object Oriented Programming](https://www.youtube.com/watch?v=xyCE9D-tzqM) — Tarek Alabd
-- **English:** [Array of Objects in C++](https://www.youtube.com/watch?v=ObUUe9ujYoY) — Bro Code (structs وarrays، ونفس الفكرة مع الكلاس)
+- **English:** [STRUCTS in C++ explained](https://www.youtube.com/watch?v=ObUUe9ujYoY) — Bro Code (structs وarrays، ونفس الفكرة مع الكلاس)
 
 ### Strings
 
 - **Arabic:** [[Arabic] Fundamentals Of Programming With C++ #038 — Array](https://www.youtube.com/watch?v=NWP1cTeDFVY) — Elzero Web School
-- **English:** [Strings in C++](https://www.youtube.com/watch?v=ENDaJi08jCU) — The Cherno
+- **English:** [Arrays in C++](https://www.youtube.com/watch?v=ENDaJi08jCU) — The Cherno
 
 ### Maximum and Comparison
 
@@ -35,8 +35,8 @@
 
 ### Euclidean Algorithm (GCD)
 
-- **Arabic:** [خوارزمية إقليدس — Greatest Common Divisor](https://www.youtube.com/watch?v=pUbdCmIHzio) — الدكتور سرمد وليد (نفس فكرة القسمة المتكررة)
-- **English:** [GCD of Two Numbers using Recursion in C++](https://www.youtube.com/watch?v=qDCJ1UhP5As) — CodeWithBK
+- **Arabic:** [القاسم المشترك الأكبر GCD لغة c++](https://www.youtube.com/watch?v=QP9ejn6xx8s) — Tareq Shareef
+- **English:** [c++ program to calculate GCD](https://www.youtube.com/watch?v=J7VsHF53FYU) — Tarun Sir
 
 ### Arrays and Tables
 
