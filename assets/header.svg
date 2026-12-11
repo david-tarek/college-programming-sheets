@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="College Programming Sheets — C++ solutions, explanations, and study resources across four cohorts.">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.9" cy="0.1" r="0.8">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="280" rx="24" fill="#0B1020"/>
+  <rect x="1" y="1" width="1198" height="278" rx="23" fill="none" stroke="#94A3B8" stroke-opacity="0.18"/>
+  <rect width="1200" height="280" rx="24" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accent)"/>
+  <text x="56" y="58" font-family="Consolas, monospace" font-size="13" letter-spacing="2" fill="#8B5CF6" fill-opacity="0.95">COMP 205 · OBJECT-ORIENTED PROGRAMMING</text>
+  <text x="56" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#F8FAFC">College Programming Sheets</text>
+  <text x="56" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#94A3B8">C++ solutions, explanations, and study resources across four cohorts.</text>
+  <rect x="56" y="220" width="133" height="30" rx="15" fill="#8B5CF6" fill-opacity="0.08" stroke="#8B5CF6" stroke-opacity="0.28"/>
+  <text x="71" y="240" font-family="Consolas, monospace" font-size="13" fill="#F8FAFC" fill-opacity="0.92">40+ solutions</text>
+  <rect x="201" y="220" width="101" height="30" rx="15" fill="#8B5CF6" fill-opacity="0.08" stroke="#8B5CF6" stroke-opacity="0.28"/>
+  <text x="216" y="240" font-family="Consolas, monospace" font-size="13" fill="#F8FAFC" fill-opacity="0.92">11 sheets</text>
+  <rect x="314" y="220" width="101" height="30" rx="15" fill="#8B5CF6" fill-opacity="0.08" stroke="#8B5CF6" stroke-opacity="0.28"/>
+  <text x="329" y="240" font-family="Consolas, monospace" font-size="13" fill="#F8FAFC" fill-opacity="0.92">2022–2026</text>
+  <text x="1144" y="240" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#8B5CF6">github.com/david-tarek</text>
+</svg>
