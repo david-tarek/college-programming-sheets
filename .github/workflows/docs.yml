@@ -37,7 +37,9 @@ jobs:
       - name: Check external links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --accept 200,206,429 --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36' --no-progress './**/*.md'
+          # `oj5t0Nso6Oo` is the documented inconclusive YouTube link kept by
+          # YOUTUBE_AUDIT.md; exclude it so scheduled checks fail only on new breakage.
+          args: --accept 200,206,429 --exclude 'oj5t0Nso6Oo' --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36' --no-progress './**/*.md'
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
