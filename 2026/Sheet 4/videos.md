@@ -22,7 +22,7 @@
 ## Prime Numbers
 
 - **Arabic:** [الأعداد الأولية — شرح مبسط](https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%A3%D8%B9%D8%AF%D8%A7%D8%AF+%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%8A%D8%A9+%D8%B4%D8%B1%D8%AD) — نتائج بحث مختارة
-- **English:** [Prime Number Program in C++](https://www.geeksforgeeks.org/cpp/cpp-program-to-check-prime-number/) — GeeksforGeeks
+- **English:** [Prime Number Program in C++](https://www.programiz.com/cpp-programming/examples/prime-number) — Programiz
 
 ## 2D Arrays (Matrices)
 

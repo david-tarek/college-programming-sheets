@@ -50,7 +50,7 @@
 
 ### Modulus and Divisibility
 
-- **English:** [C++ Modulus Operator](https://www.youtube.com/watch?v=RSqP3WCt_-Y) — Engineer4Free (مع مثال القسمة على عدد)
+- **English:** [Modulo Operator in C++ Tutorial](https://www.youtube.com/watch?v=Taau0eeI9Ug) — Professor Hester
 
 ### Average
 

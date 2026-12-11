@@ -12,7 +12,7 @@
 ## Initialization List
 
 - **Arabic:** [(12) Constructors in C++](https://www.youtube.com/watch?v=0JoeLHRzYHw) — Tarek Alabd (شرح قائمة التهيئة)
-- **English:** [Member Initializer Lists in C++](https://www.youtube.com/watch?v=1LGJSRFrxqQ) — CodeBeauty
+- **English:** [Member Initializer Lists in C++](https://www.youtube.com/watch?v=1nfuYMXjZsA) — The Cherno
 
 ## Copy Constructor
 
@@ -22,7 +22,7 @@
 ## Constructor with Default Parameters
 
 - **Arabic:** [26 Function part 9 — Default arguments](https://www.youtube.com/watch?v=7p78-PgRfU4) — Adel Nasim
-- **English:** [Default Arguments in C++](https://www.youtube.com/watch?v=1LGJSRFrxqQ) — CodeBeauty
+- **English:** [Default Arguments | C++ Tutorial](https://www.youtube.com/watch?v=SvMu12tga-g) — Portfolio Courses
 
 ## Static Members
 
@@ -47,8 +47,7 @@
 
 ## Binary Search
 
-- **Arabic:** [Binary Search — شرح خوارزمية البحث الثنائي](https://www.youtube.com/watch?v=hoJtA92G0KQ) — فوت آي تي
-- **English:** [Binary Search algorithm in C++](https://www.youtube.com/watch?v=6ysjqCUv3K4) — mycodeschool
+- **English:** [Introduction to Binary Search (Data Structures & Algorithms #10)](https://www.youtube.com/watch?v=6ysjqCUv3K4) — CS Dojo
 
 ## Passing Objects to Functions
 

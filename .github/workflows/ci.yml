@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Compile every C++ source file
+        run: |
+          set -euo pipefail
+          find . -type f \( -name '*.cpp' -o -name '*.c++' \) -print0 \
+            | xargs -0 -n1 -P4 g++ -std=c++17 -fsyntax-only
