@@ -18,8 +18,8 @@
 
 ### Strings
 
-- **Arabic:** [[Arabic] Fundamentals Of Programming With C++ #038 — Array](https://www.youtube.com/watch?v=NWP1cTeDFVY) — Elzero Web School
-- **English:** [Arrays in C++](https://www.youtube.com/watch?v=ENDaJi08jCU) — The Cherno
+- **Arabic:** [[Arabic] Fundamentals Of Programming With C++ #045 — String](https://www.youtube.com/watch?v=oyYC2dOekeU) — Elzero Web School
+- **English:** [Strings in C++](https://www.youtube.com/watch?v=ijIxcB9qjaU) — The Cherno
 
 ### Maximum and Comparison
 
