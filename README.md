@@ -40,7 +40,7 @@ _Counts verified as of December 2026._
 | [2025](./2025/) | 3 | 13 | 7 |
 | [2024](./2024/) | 2 | 10 | 5 |
 | [2022](./2022/) | 1 | 4 | 3 |
-| **Total** | **11** | **43** | **29** |
+| **Total** | **11** | **43** | **28** |
 
 These counts describe the current inventory. They do not guarantee that every solution is correct or that every sheet is complete. Each cohort README lists the sheets that are available and any sheets that have not been uploaded yet.
 
